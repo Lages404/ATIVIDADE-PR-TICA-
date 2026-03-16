@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+</head>
+<body>
+    <form action="sucesso.html " method="GET">
+
+                <label for="name">Nome:</label>
+                <input type="text" id="Nome" name="nome">
+            <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <br>
+                <label for="assunto">Assunto:</label>
+                <input type="text" id="assunto" name="assunto">
+            <br>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem"></textarea>
+               <br>
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone">
+            <br>
+                 <label for="genero">Gênero:</label>
+                <select id="genero" name="genero">
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="nao_dizer">Prefiro não dizer</option>
+                </select>
+        <br>
+        <button type="button" onclick="document.querySelector('form').reset();">Limpar</button>
+        <input type="submit" value="Enviar">
+        <button type="button" onclick="window.location.href='index.html'">Voltar a página anterior</button>
+    </form>
+</body>
+</html>
